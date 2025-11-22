@@ -31,8 +31,11 @@ A Python-based pipeline for extracting Argo oceanographic data from NetCDF files
 
 ## Usage
 ```bash
-# Setup database schema
-python setup_database.py
+
+pip install -r requirements.txt
+
+# Download netcdf files
+python download_argo_data.py
 
 # Import NetCDF files
 python netcdf_to_postgres.py
