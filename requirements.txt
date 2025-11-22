@@ -1,0 +1,23 @@
+# Core dependencies
+Flask==2.3.0
+Flask-CORS==4.0.0
+psycopg2-binary==2.9.6
+pandas==2.0.0
+numpy==1.24.0
+netCDF4==1.6.4
+
+# NLP libraries
+nltk==3.8.1
+scikit-learn==1.3.0
+
+# Utilities
+python-dotenv==1.0.0
+requests==2.31.0
+tqdm==4.65.0
+
+# Testing
+pytest==7.4.0
+pytest-cov==4.1.0
+
+# Development
+black==23.3.0
